@@ -1,0 +1,7 @@
+{
+  "name": "stastr-aviation",
+  "assets": {
+    "directory": ".",
+    "notFoundStrategy": "singlePageApplication"
+  }
+}

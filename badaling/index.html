@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Badaling Great Wall aerial experience cinematic B2B demo." />
+    <title>Badaling Aerial Mission | Film Demo</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-heli-view="whole" data-part="rotor" data-lang="en">
+    <div class="film-progress" id="filmProgress" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="nav">
+      <a class="brand" href="#opening" aria-label="Badaling Aerial Mission">
+        <span>BA</span>
+        <strong>Badaling Aerial</strong>
+      </a>
+      <nav>
+        <a href="#wallRun" data-i18n="navStory">Story</a>
+        <a href="#mission" data-i18n="navMission">Routes</a>
+        <a href="#h125">H125</a>
+        <a href="#partner" data-i18n="navPartner">Partner</a>
+      </nav>
+      <div class="nav-tools">
+        <div class="lang-switch" id="langSwitch" aria-label="Language switch"></div>
+        <a class="quote-link" href="#partner" data-i18n="briefGroup">Brief a group</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="opening page" id="opening">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">Aerial experience for Beijing programs</p>
+          <h1 class="kinetic" data-kinetic>
+            See Beijing<br />
+            above the Wall.
+          </h1>
+          <p class="lede">
+            A short, cinematic briefing for DMCs, incentive planners and private travel teams.
+            Show the flight first. Discuss the program after.
+          </p>
+          <div class="hero-actions">
+            <a class="button dark" href="#wallRun" data-i18n="startScroll">Enter experience</a>
+            <a class="button light" href="#mission" data-i18n="openMission">View routes</a>
+          </div>
+        </div>
+
+        <div class="video-stage" aria-label="Badaling aerial video preview">
+          <video id="heroVideo" autoplay muted loop playsinline preload="metadata" poster="./media/real/badaling-real-flight-poster.jpg">
+            <source src="./media/real/badaling-real-flight-teaser.mp4" type="video/mp4" />
+            <source src="./media/badaling-aerial-h264.mp4" type="video/mp4" />
+            <source src="./media/badaling-aerial-demo.mp4" type="video/mp4" />
+          </video>
+          <div class="subtitle-card">
+            <span>Scene 01</span>
+            <strong data-i18n="heroCaption">Let the flight do the first explanation.</strong>
+          </div>
+          <div class="clip-switcher" id="clipSwitcher" aria-label="Video clip switcher"></div>
+        </div>
+      </section>
+
+      <section class="film-sequence page" id="filmSequence">
+        <div class="sequence-copy">
+          <p class="eyebrow" data-i18n="sequenceEyebrow">两段实拍素材</p>
+          <h2 data-kinetic>先给客户看见，再让客户选择。</h2>
+          <p data-i18n="sequenceText">
+            最新实拍负责建立飞机临场感，前一版航拍负责补足空中路径和长城环境。外联页面不需要一次性播放所有素材，而是让客户按兴趣进入。
+          </p>
+        </div>
+        <div class="sequence-grid">
+          <article class="clip-card">
+            <video playsinline preload="none" poster="./media/real/badaling-real-flight-poster.jpg" controls>
+              <source src="./media/real/badaling-real-flight-mobile.mp4" type="video/mp4" media="(max-width: 760px)" />
+              <source src="./media/real/badaling-real-flight-web.mp4" type="video/mp4" />
+            </video>
+            <span data-i18n="clip1Tag">Clip 01 / 真机临场</span>
+            <strong data-i18n="clip1Title">靠近飞机，先建立真实感。</strong>
+          </article>
+          <article class="clip-card">
+            <video playsinline preload="none" poster="./media/badaling-poster.jpg" controls>
+              <source src="./media/badaling-aerial-mobile.mp4" type="video/mp4" media="(max-width: 760px)" />
+              <source src="./media/badaling-aerial-h264.mp4" type="video/mp4" />
+              <source src="./media/badaling-aerial-demo.mp4" type="video/mp4" />
+            </video>
+            <span data-i18n="clip2Tag">Clip 02 / 空中视角</span>
+            <strong data-i18n="clip2Title">看见长城和山脊，理解航线价值。</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="wall-run" id="wallRun">
+        <div class="wall-canvas" aria-hidden="true">
+          <div class="wall-blocks" id="wallBlocks"></div>
+          <svg viewBox="0 0 1440 2600" preserveAspectRatio="none">
+            <path class="wall-shadow" d="M90 130 C260 260 170 430 390 570 C600 704 520 940 760 1080 C1010 1228 850 1500 1120 1660 C1370 1810 1130 2120 1360 2440" />
+            <path class="wall-main" id="wallMain" d="M90 130 C260 260 170 430 390 570 C600 704 520 940 760 1080 C1010 1228 850 1500 1120 1660 C1370 1810 1130 2120 1360 2440" />
+            <path class="wall-highlight" id="wallHighlight" d="M90 130 C260 260 170 430 390 570 C600 704 520 940 760 1080 C1010 1228 850 1500 1120 1660 C1370 1810 1130 2120 1360 2440" />
+          </svg>
+        </div>
+
+        <article class="story-page page flip-card">
+          <div>
+            <span class="page-num" data-i18n="story1Num">01 / 登机</span>
+            <h2 data-kinetic>不是多一个景点。</h2>
+            <p data-i18n="story1Text">它应该像北京行程结束后，客户还会反复讲起的那个瞬间。</p>
+          </div>
+          <figure>
+            <img src="./media/real/badaling-fbo.jpg" alt="Badaling airport terminal" loading="lazy" />
+          </figure>
+        </article>
+
+        <article class="story-page page flip-card reverse">
+          <div>
+            <span class="page-num" data-i18n="story2Num">02 / 舷窗</span>
+            <h2 data-kinetic>舷窗自己会销售。</h2>
+            <p data-i18n="story2Text">机舱、耳机、玻璃、光线、山脊和长城线条，要让客户相信这是真正发生的飞行。</p>
+          </div>
+          <figure>
+            <img src="./media/real/cockpit-real.jpg" alt="Cockpit view over Badaling area" loading="lazy" />
+          </figure>
+        </article>
+
+        <article class="story-page page flip-card">
+          <div>
+            <span class="page-num" data-i18n="story3Num">03 / 记忆点</span>
+            <h2 data-kinetic>一个清晰的高端模块。</h2>
+            <p data-i18n="story3Text">对奖励团、VIP 小团和海外代理来说，卖点很简单：北京段的高记忆点。</p>
+          </div>
+          <figure>
+            <img src="./media/real/wall-aerial-overhead.jpg" alt="Aerial view of Badaling Great Wall" loading="lazy" />
+          </figure>
+        </article>
+      </section>
+
+      <section class="mission" id="mission">
+        <div class="mission-sticky page">
+          <div class="mission-copy">
+            <p class="eyebrow" data-i18n="missionEyebrow">航前任务板</p>
+            <h2 data-kinetic>让航线像一次行动。</h2>
+            <p data-i18n="missionIntro">
+              页面停在这里，让客户可以选择 12 / 15 / 20 公里航线。沙盘为业务表达用的 2.5D 地理示意，真实执行仍以空域、天气、运行限制和现场安全评估为准。
+            </p>
+            <div class="mission-tabs" id="missionTabs"></div>
+            <aside class="intel-card">
+              <span id="missionCode">ROUTE 12KM</span>
+              <strong id="missionName">12公里南侧体验航线</strong>
+              <p id="missionText">从八达岭机场起飞，飞向八达岭长城南侧区域，在八达岭野生动物园上空完成观景后返回。</p>
+              <dl>
+                <div><dt data-i18n="objectiveLabel">任务</dt><dd id="missionObjective">南侧轻量体验</dd></div>
+                <div><dt data-i18n="routeLabel">航线</dt><dd id="missionPathText">机场 → 南侧区域 → 野生动物园上空 → 返航</dd></div>
+                <div><dt data-i18n="gateLabel">前提</dt><dd data-i18n="gateText">空域 / 天气 / 安全评估</dd></div>
+              </dl>
+            </aside>
+          </div>
+
+          <div class="mission-board">
+            <div class="board-bg"></div>
+            <div class="terrain-layer terrain-back"></div>
+            <div class="terrain-layer terrain-mid"></div>
+            <div class="terrain-layer terrain-front"></div>
+            <div class="scan-lines" aria-hidden="true"></div>
+            <svg class="mission-svg" viewBox="0 0 1100 680" role="img" aria-labelledby="missionTitle">
+              <title id="missionTitle">Badaling aerial mission briefing route</title>
+              <defs>
+                <filter id="routeGlow">
+                  <feGaussianBlur stdDeviation="6" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+              <path class="terrain-contour c1" d="M70 540 C210 470 310 506 438 402 C560 304 680 336 802 210 C900 108 1008 112 1066 76" />
+              <path class="terrain-contour c2" d="M96 594 C250 516 392 552 520 430 C654 300 760 344 884 236 C990 144 1044 160 1090 130" />
+              <path class="great-wall-line" d="M132 448 C266 338 360 404 482 282 C596 166 718 238 842 130 C928 54 1010 76 1060 38" />
+              <path class="route-path route-shadow" id="routeShadow" d="M122 552 C238 486 352 488 462 436 C568 386 648 338 742 282 C836 224 912 164 996 108" />
+              <path class="route-path route-active" id="routeActive" d="M122 552 C238 486 352 488 462 436 C568 386 648 338 742 282 C836 224 912 164 996 108" />
+              <g class="orbit-ring" id="orbitRing"><circle cx="0" cy="0" r="58"/></g>
+              <g class="mission-heli" id="missionHeli">
+                <circle r="28" />
+                <path d="M-20 0h35l14 9-15 3h-34zM-5-8h17l8 8H-12zM22 2l44 10-4 9-45-13zM-3-21h72M8-21h-62M-2 18h46" />
+              </g>
+              <g class="pin airport" transform="translate(122 552)"><circle r="14"/><text x="22" y="5" data-pin="airport">八达岭机场</text></g>
+              <g class="pin safari" transform="translate(414 454)"><circle r="12"/><text x="20" y="4" data-pin="safari">野生动物园上空</text></g>
+              <g class="pin south" transform="translate(514 414)"><circle r="12"/><text x="20" y="4" data-pin="south">南侧 / 花家峪</text></g>
+              <g class="pin wall" transform="translate(746 280)"><circle r="14"/><text x="22" y="5" data-pin="wall">八达岭长城</text></g>
+              <g class="pin hero-slope" transform="translate(938 146)"><circle r="14"/><text x="-142" y="5" data-pin="hero">好汉坡最高点</text></g>
+            </svg>
+            <div class="route-distance" id="routeDistance">12 km</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="aircraft-section page" id="h125">
+        <div class="aircraft-copy">
+          <p class="eyebrow">H125 / AS350 Squirrel</p>
+          <h2 data-kinetic>真机影像档案。</h2>
+          <p data-i18n="h125Intro">
+            小松鼠机型改成真实影像档案：停机坪、驾驶舱、舷窗、登机和运行限制都能切换查看。质感先靠真实画面建立，再用热点解释客户最关心的位置。
+          </p>
+          <div class="aircraft-tabs" id="aircraftTabs" aria-label="Aircraft dossier scenes"></div>
+        </div>
+        <div class="aircraft-stage" id="aircraftStage">
+          <div class="aircraft-media" id="aircraftMedia">
+            <img id="aircraftImage" src="./media/real/family-boarding.jpg" alt="Guests boarding helicopter at Badaling" loading="lazy" />
+          </div>
+          <div class="aircraft-hotspots" id="aircraftHotspots" aria-label="Aircraft scene highlights"></div>
+          <aside class="aircraft-card">
+            <span id="aircraftMode">EXTERIOR</span>
+            <strong id="aircraftTitle">真实停机坪展示</strong>
+            <p id="aircraftText">先看真机比例、停机坪距离和登机动线，比低质 3D 更适合发给高端代理。</p>
+          </aside>
+          <div class="film-strip" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="partner page" id="partner">
+        <div class="partner-video">
+          <video autoplay muted loop playsinline preload="metadata" data-ambient-video poster="./media/real/badaling-real-flight-poster.jpg">
+            <source src="./media/real/badaling-real-flight-teaser.mp4" type="video/mp4" />
+            <source src="./media/badaling-aerial-h264.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="partner-copy">
+          <p class="eyebrow" data-i18n="partnerEyebrow">合作版本</p>
+          <h2 data-kinetic>发一个场景，不只是附件。</h2>
+          <p data-i18n="partnerText">
+            后续外联链接应先展示飞行画面、航线任务板、小松鼠机型和合作场景。PDF 变成辅助材料，而不是第一眼的主角。
+          </p>
+          <div class="contact-actions" id="contactActions">
+            <a class="contact-action mail-action" data-contact="email" target="_blank" rel="noopener" data-i18n="emailAction">邮件咨询</a>
+            <button class="contact-action" type="button" data-open-wechat data-i18n="wechatAction">微信二维码</button>
+            <a class="contact-action" href="tel:+8618685128509" data-i18n="phoneAction">电话联系</a>
+          </div>
+          <p class="contact-note"><span data-i18n="contactNote">微信 / 电话：</span><strong>18685128509</strong></p>
+          <div class="wechat-card" data-open-wechat role="button" tabindex="0" aria-label="Open WeChat QR code">
+            <img src="./media/real/wechat-qr.jpg" alt="WeChat QR code for Jason" loading="lazy" />
+            <div>
+              <span data-i18n="wechatQrTitle">扫码添加微信</span>
+              <strong>18685128509</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside class="mobile-contact-bar" aria-label="Quick contact">
+      <a class="mail-action" data-contact="email" target="_blank" rel="noopener" data-i18n="emailShort">邮件</a>
+      <button type="button" data-open-wechat data-i18n="wechatShort">微信</button>
+      <a href="tel:+8618685128509" data-i18n="phoneShort">电话</a>
+    </aside>
+
+    <div class="wechat-modal" id="wechatModal" aria-hidden="true">
+      <button class="wechat-modal-backdrop" type="button" data-close-wechat aria-label="Close WeChat QR code"></button>
+      <section class="wechat-dialog" role="dialog" aria-modal="true" aria-labelledby="wechatDialogTitle">
+        <button class="wechat-close" type="button" data-close-wechat aria-label="Close">×</button>
+        <p class="eyebrow" data-i18n="scanWechat">WeChat</p>
+        <h2 id="wechatDialogTitle" data-i18n="wechatQrTitle">扫码添加微信</h2>
+        <p data-i18n="wechatQrText">适合快速沟通团队日期、人数、航线偏好和合作需求。</p>
+        <img src="./media/real/wechat-qr.jpg" alt="WeChat QR code for Jason" />
+        <button class="copy-wechat" type="button" data-copy="18685128509" data-i18n="copyWechat">复制微信号 18685128509</button>
+      </section>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
